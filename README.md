@@ -1,0 +1,1 @@
+Versión final OK con foto incluida en /assets/italo.jpg — Italo Campos Montenegro, Académico UVM.
